@@ -1,8 +1,4 @@
-This Wiki page describes how to build CEF on Debian 7 systems.
-
-**Note to Editors: Changes made to this Wiki page without prior approval via the [CEF Forum](http://magpcss.org/ceforum/) or[ Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues?status=new&status=open) may be lost or reverted.**
-
-***
+from https://bitbucket.org/chromiumembedded/cef
 
 **Note: Developing Chromium/CEF on Debian 7 is not recommended. Building CEF on Debian 7 is currently necessary to support Debian 7 client installations until such time as the [GLIBC version issue](https://bitbucket.org/chromiumembedded/cef/issue/1575) is resolved.**
 
