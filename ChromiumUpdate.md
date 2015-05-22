@@ -1,8 +1,4 @@
-This Wiki page describes how to update CEF to use the newest Chromium revision.
-
-**Note to Editors: Changes made to this Wiki page without prior approval via the [CEF Forum](http://magpcss.org/ceforum/) or[ Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues?status=new&status=open) may be lost or reverted.**
-
-***
+from https://bitbucket.org/chromiumembedded/cef
 
 The Chromium developers work very hard to introduce new features and capabilities as quickly as possible. Consiquently, projects like CEF that depend on Chromium must also be updated regularly. The update process can be complicated and must be done carefully to avoid introducing new bugs and breakage. Below are the steps to follow when updating CEF to work with a new Chromium revision.
 
