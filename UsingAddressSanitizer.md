@@ -1,11 +1,4 @@
-This Wiki page explains how to use AddressSanitizer with CEF-based applications.
-
-**Note to Editors: Changes made to this Wiki page without prior approval via the [CEF Forum](http://magpcss.org/ceforum/) or[ Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues?status=new&status=open) may be lost or reverted.**
-
-***
-[TOC]
-***
-
+from https://bitbucket.org/chromiumembedded/cef
 # Overview
 
 [AddressSanitizer](https://code.google.com/p/address-sanitizer/) (ASan) is a fast memory error detector based on compiler instrumentation (LLVM). The below instructions relate to using ASan with CEF-based applications on Linux. ASan is also supported on OS X and Windows (experimental) but usage with CEF has not been tested on those platforms. For examples of ASan output see [this bug](https://bitbucket.org/chromiumembedded/cef/issue/1457) and [this bug](https://bitbucket.org/chromiumembedded/cef/issue/1458).
