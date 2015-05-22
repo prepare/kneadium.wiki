@@ -1,10 +1,4 @@
-This Wiki page provides an overview of CEF3 and general usage information.
-
-**Note to Editors: Changes made to this Wiki page without prior approval via the [CEF Forum](http://magpcss.org/ceforum/) or[ Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues?status=new&status=open) may be lost or reverted.**
-
-***
-[TOC]
-***
+from https://bitbucket.org/chromiumembedded/cef
 
 # Introduction
 
