@@ -1,8 +1,4 @@
-This Wiki page lists notes for CEF releases.
-
-**Note to Editors: Changes made to this Wiki page without prior approval via the [CEF Forum](http://magpcss.org/ceforum/) or[ Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues?status=new&status=open) may be lost or reverted.**
-
-***
+from https://bitbucket.org/chromiumembedded/cef
 
 **For more frequent updates download nightly builds from [http://cefbuilds.com](http://cefbuilds.com)**
 
