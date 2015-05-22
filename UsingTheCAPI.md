@@ -1,8 +1,4 @@
-This Wiki page provides information on how to use the CEF C API in a client application.
-
-**Note to Editors: Changes made to this Wiki page without prior approval via the [CEF Forum](http://magpcss.org/ceforum/) or[ Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues?status=new&status=open) may be lost or reverted.**
-
-***
+from https://bitbucket.org/chromiumembedded/cef
 
 # Introduction
 
