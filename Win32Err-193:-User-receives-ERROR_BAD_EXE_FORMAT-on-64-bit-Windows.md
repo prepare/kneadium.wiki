@@ -1,4 +1,4 @@
-Build on Win7 64bits, release mode ->please set  VS prefer 32 bits
+build 32 bits app
 
 from
 https://technet.microsoft.com/en-us/library/cc782541%28v=ws.10%29.aspx
