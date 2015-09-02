@@ -1,5 +1,8 @@
-Build on Win7 64bits, release mode -> set prefer 32 bits
+Build on Win7 64bits, release mode ->please set  VS prefer 32 bits
+
+from
 https://technet.microsoft.com/en-us/library/cc782541%28v=ws.10%29.aspx
+
 User receives ERROR_BAD_EXE_FORMAT on 64-bit Windows
 1 out of 2 rated this helpful - Rate this topic
 
