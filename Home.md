@@ -10,9 +10,10 @@ built with VS2015 -> ok
 
 
 -----
-cef 3.2357
-VS2010 : note
-suppress following warning
+CEF 3.2526.1366.g8617e7c (Chromium 47.0.2526.80) Win32
+built with VS2010 ->ok  (Feb 2016)
+
+but *** must suppress following warning
 
 libcef_dll_wrapper
 4481;
