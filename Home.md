@@ -1,5 +1,8 @@
 Just Another .Net - Cef3 Bridge
 
+under construction,
+not stable API
+
 CEF 3.2526.1366.g8617e7c (Chromium 47.0.2526.80) Win32
 built with VS2015 ->ok  (Feb 2016)
 
