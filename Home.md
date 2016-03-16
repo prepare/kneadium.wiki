@@ -4,7 +4,7 @@ Just Another .Net - Cef3 Bridge
 **not stable APIs**
 
 CEF CEF 3.2623.1395.g3034273 (Chromium 49.0.2623.87) Win32
-built with VS2015 ->ok  (Feb 2016)
+built with VS2015 ->ok  (March 2016)
 
 CEF 3.2526.1366.g8617e7c (Chromium 47.0.2526.80) Win32
 built with VS2015 ->ok  (Feb 2016)
