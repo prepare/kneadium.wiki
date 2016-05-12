@@ -1,7 +1,19 @@
 Just Another .Net - Cef3 Bridge
 
+**Steps**
+ 1. Extract original Cef3
+
+ 2. Do Patch with BridgeBuilder
+
+ 3. Lets build it. 
+
 **CefBridge is under construction,**
 **not stable APIs**
+
+
+CEF 3.2623.1399.g64e2fe1 (Chromium 49.0.2623.110) Win32
+built with VS2015 ->ok  (May 2016)
+
 
 CEF CEF 3.2623.1395.g3034273 (Chromium 49.0.2623.87) Win32
 built with VS2015 ->ok  (March 2016)
