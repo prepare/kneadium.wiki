@@ -13,8 +13,9 @@ Just Another .Net - Cef3 Bridge
 ***Latest Original Cef*** see
 http://opensource.spotify.com/cefbuilds/index.html
 
------
 
+Cef 3.2704 NOT run on Windows Vista
+ 
 CEF 3.2623.1399.g64e2fe1 (Chromium 49.0.2623.110) Win32
 built with VS2015 ->ok  (May 2016)
 
