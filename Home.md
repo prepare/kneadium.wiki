@@ -7,7 +7,7 @@ Just Another .Net - Cef3 Bridge
 
  3. Lets build it. 
 
-**CefBridge is under construction,**
+**CefBridge is under Construction,**
 **not stable APIs**
 
 ***Latest Original Cef*** see
