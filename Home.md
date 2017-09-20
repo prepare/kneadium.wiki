@@ -13,3 +13,5 @@ Just Another .Net - Cef3 Bridge
 ***Latest Original Cef*** see
 http://opensource.spotify.com/cefbuilds/index.html
 
+
+cef switch pars => https://bitbucket.org/chromiumembedded/cef/src/master/libcef/common/cef_switches.cc?fileviewer=file-view-default
