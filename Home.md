@@ -10,9 +10,17 @@ Just Another .Net - Cef3 Bridge
 **CefBridge is under Construction,**
 **not stable APIs**
 
-***Latest Original Cef*** see
-http://opensource.spotify.com/cefbuilds/index.html
+---
+Wiki:
+
+  [1. BackGround](https://github.com/prepare/kneadium/issues/14)
+  [2. How to debug Render Process](https://github.com/prepare/kneadium/issues/15)
+
 
 ---
 
-cef switch pars => https://bitbucket.org/chromiumembedded/cef/src/master/libcef/common/cef_switches.cc?fileviewer=file-view-default
+***Latest Original Cef*** see
+http://opensource.spotify.com/cefbuilds/index.html
+
+ 
+
