@@ -9,7 +9,7 @@ Wiki:
 
   [2. How to debug Render Process](https://github.com/prepare/kneadium/issues/15)
 
-  [3. Build kneadium's cefclient.dll](https://github.com/prepare/kneadium/issues/22) 
+  [3. How to Build kneadium's cefclient.dll](https://github.com/prepare/kneadium/issues/22) 
 
 ---
 
