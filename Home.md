@@ -1,15 +1,7 @@
 Just Another .Net - Cef3 Bridge
-
-**Steps**
- 1. Extract original Cef3
-
- 2. Do Patch with BridgeBuilder
-
- 3. Lets build it. 
-
+ 
 **CefBridge is under Construction,**
 **not stable APIs**
-
 ---
 Wiki:
 
@@ -17,6 +9,7 @@ Wiki:
 
   [2. How to debug Render Process](https://github.com/prepare/kneadium/issues/15)
 
+  [3. Build kneadium's cefclient.dll](https://github.com/prepare/kneadium/issues/22) 
 
 ---
 
