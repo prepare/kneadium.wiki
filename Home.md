@@ -7,9 +7,11 @@ Wiki:
 
   [1. BackGround](https://github.com/prepare/kneadium/issues/14)
 
-  [2. How to debug Render Process](https://github.com/prepare/kneadium/issues/15)
+  [2. How to Build kneadium's cefclient.dll](https://github.com/prepare/kneadium/issues/22) 
 
-  [3. How to Build kneadium's cefclient.dll](https://github.com/prepare/kneadium/issues/22) 
+  [3. How to debug Render Process](https://github.com/prepare/kneadium/issues/15)
+
+
 
 ---
 
